@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기 아케이드",
+  "description": "닉네임만으로 10초 동안 0.8초마다 나타나는 두더지를 잡아 브라우저에 최고 점수와 Top 3 랭킹을 기록하는 단일 index.html 아케이드 게임입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
